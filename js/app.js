@@ -5,7 +5,7 @@
    =================================================================== */
 
 // ---- Edit me: wedding date/time (used by the countdown) ----
-const WEDDING_DATE = new Date('2027-01-30T12:00:00+05:30');
+const WEDDING_DATE = new Date('2028-01-30T12:00:00+05:30');
 
 // ---- Edit me: the day's schedule ----
 const SCHEDULE = [
