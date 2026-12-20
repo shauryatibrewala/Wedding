@@ -1,6 +1,6 @@
 # Shaurya & Shruti — Wedding Dashboard
 
-A single-site wedding dashboard for Taj The Trees, Mumbai (31 Jan 2027), built from the event contract. No build step, no backend — pure HTML/CSS/JS, ready for GitHub Pages.
+A single-site wedding dashboard for Taj The Trees, Mumbai (31 Jan 2028), built from the event contract. No build step, no backend — pure HTML/CSS/JS, ready for GitHub Pages.
 
 **Sections**
 - **Countdown** to the wedding date
